@@ -3,7 +3,6 @@ import { Mail, FileText, ArrowUpRight, MapPin } from "lucide-react";
 import { projects } from "@/lib/data";
 import ProjectShowcase from "@/components/ProjectShowcase";
 
-// Inline SVG icons (since lucide-react v1+ removed brand icons)
 function GithubIcon({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
@@ -32,7 +31,7 @@ const PROFILE = {
   email: "davitlezhava1@gmail.com",
   github: "https://github.com/datonix-art",
   linkedin: "https://linkedin.com/in/davitlezhava7",
-  cvUrl: "/resume.pdf", 
+  cvUrl: "/resume.pdf"
 };
 
 export default function Home() {
@@ -40,7 +39,6 @@ export default function Home() {
     <div className="min-h-screen bg-zinc-950 text-zinc-100 bg-[linear-gradient(to_right,#18181b_1px,transparent_1px),linear-gradient(to_bottom,#18181b_1px,transparent_1px)] bg-[size:4rem_4rem]">
       <main className="mx-auto max-w-4xl px-6 py-16 md:py-24">
         
-        {/* Top Status Bar */}
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div className="inline-flex items-center gap-2 border border-zinc-800 bg-zinc-900/90 px-3 py-1 font-mono text-xs text-zinc-400">
             <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
@@ -48,7 +46,6 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Hero Section: Bio + Profile Picture */}
         <header className="mt-8 flex flex-col-reverse gap-8 sm:flex-row sm:items-start sm:justify-between">
           <div className="flex-1">
             <p className="font-mono text-sm text-emerald-400">
@@ -62,7 +59,6 @@ export default function Home() {
               retrieval-augmented AI pipelines, and full-stack web architecture.
             </p>
 
-            {/* Contact & Social Action Bar */}
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <a
                 href={PROFILE.cvUrl}
@@ -104,7 +100,6 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Profile Picture Frame */}
           <div className="shrink-0">
             <div className="relative h-28 w-28 overflow-hidden border border-zinc-800 bg-zinc-900 p-1 sm:h-36 sm:w-36">
               <div className="relative h-full w-full overflow-hidden">
@@ -116,17 +111,14 @@ export default function Home() {
                   className="object-cover transition duration-300"
                 />
               </div>
-              {/* Subtle corner accent matching your grid theme */}
               <span className="absolute right-0 top-0 h-2 w-2 border-r border-t border-emerald-400" />
               <span className="absolute bottom-0 left-0 h-2 w-2 border-b border-l border-emerald-400" />
             </div>
           </div>
         </header>
 
-        {/* Divider */}
         <div className="my-12 border-t border-zinc-800/80" />
 
-        {/* Projects */}
         <section aria-label="Selected Projects">
           <ProjectShowcase projects={projects} />
         </section>
