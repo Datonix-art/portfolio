@@ -4,6 +4,10 @@ import './globals.css'
 export const metadata: Metadata = {
   title: "Davit Lezhava — Portfolio",
   description: "Full Stack Web Developer, AI Engineer & Penetration Tester",
+  metadataBase: new URL("https://lezhava.dev"),
+  alternates: {
+    canonical: "/",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
